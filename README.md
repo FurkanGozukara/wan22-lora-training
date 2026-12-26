@@ -1,3 +1,68 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Wan 2.2 LoRA Training Guide With Musubi Tuner
+
+**An archived community guide for training Wan 2.2 LoRAs with Musubi Tuner on a rented GPU, plus the SECourses video tutorial and app for training on your own PC or in the cloud.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=ocEkhAsPOs4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [obsxrver/wan-training-webui](https://github.com/obsxrver/wan-training-webui)
+
+This guide was written by the Civitai author AI_Characters and archived by obsxrver. It lists the commands to install Musubi Tuner, download the Wan 2.2 models and train the high noise and low noise parts of a LoRA.
+
+SECourses has its own Wan 2.2 tutorial, based on more than 64 test trainings, and a Musubi Tuner app with ready presets, so that you can train without typing commands.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ocEkhAsPOs4"><img src="https://img.youtube.com/vi/ocEkhAsPOs4/maxresdefault.jpg" width="100%" alt="The Complete Wan 2.2 Training Tutorial: T2I, T2V and I2V LoRAs With One-Click Installers"></a><br><a href="https://www.youtube.com/watch?v=ocEkhAsPOs4"><b>The Complete Wan 2.2 Training Tutorial: T2I, T2V and I2V LoRAs With One-Click Installers</b></a><br><a href="https://furkangozukara.com/videos/wan-2-2-complete-training-tutorial-text-to-image-text-to-video-image/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Wan 2.2 Local Video Generation Requirements and Setup Guide](https://furkangozukara.com/guides/wan-2-2-local-video-generation-guide/): Wan 2.2 local video generation requirements explained, with VRAM per model, supported GPUs, Windows software and the fastest 1-click SwarmUI and Wan2GP setups.
+- [How to Train a LoRA on a Low VRAM GPU (6 GB and 8 GB)](https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/): Train LoRA on low VRAM GPU cards with 6 GB or 8 GB. See which models and trainers fit, how block swap and FP8 cut VRAM, and how to free VRAM before you start.
+- [LoRA Training & AI Model Fine Tuning 2027: Train Your Own AI](https://furkangozukara.com/courses/lora-training-and-ai-model-fine-tuning-2027-train-your-own-ai/): Fine-tune FLUX, Qwen Image, Wan 2.2, SDXL, Z-Image, LTX, Krea 2: LoRA & DoRA for AI image generation and video.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+- **[Wan 2.2 LoRA Training Tutorial: Text to Image & Video, Windows & Cloud](https://www.patreon.com/posts/146364344)**: Wan 2.2 complete LoRA training tutorial with Musubi Tuner, based on over 64 trainings; the ready configs train locally on GPUs with as little as 6 GB VRAM. ([guide](https://furkangozukara.com/apps/wan-2-2-lora-training-tutorial-text-to-image-video-windows-cloud/))
+
+## ❓ Questions and answers
+
+**How much VRAM does Wan 2.2 LoRA training need?**
+
+The ready SECourses configs train locally on GPUs with as little as 6 GB of VRAM.
+
+**Is there an app for Wan 2.2 LoRA training?**
+
+Yes. The [Musubi Tuner App on Patreon](https://www.patreon.com/posts/137551634) has a web page and presets for each GPU size.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # WAN2.2 LoRa Training Workflow TLDR - AI_Characters
 (I did not make this guide, I am just archiving it for reference because it is very good. Original author: https://civitai.com/user/AI_Characters)
 
